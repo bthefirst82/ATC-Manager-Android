@@ -1,0 +1,38 @@
+# Gradle
+.gradle/
+build/
+*/build/
+.kotlin/
+
+# Local configuration
+local.properties
+keystore.properties
+.claude/settings.local.json
+
+# Signing
+*.jks
+*.keystore
+!debug.keystore
+
+# Android Studio / IntelliJ
+.idea/
+*.iml
+captures/
+.externalNativeBuild/
+.cxx/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Heap dumps / profiling
+*.hprof
+
+# Superpowers brainstorming companion scratch files
+.superpowers/
+
+# Local tooling
+.omc/
